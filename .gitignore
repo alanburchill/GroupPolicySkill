@@ -1,0 +1,12 @@
+# Keep local Copilot workspace instructions out of the public repo
+.github/
+
+# Build and distribution artifacts
+dist/
+
+# Local workspace files
+*.code-workspace
+
+# OS metadata
+Thumbs.db
+.DS_Store
